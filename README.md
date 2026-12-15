@@ -4,9 +4,14 @@
   <img src="images/book-cover.png" alt="Book cover" width="320">
 </p>
 
-A short introduction to privacy on Ethereum and what different privacy approaches can protect. checkout first revision [here](https://github.com/hisoka-io/how-to-disappear-on-ethereum/blob/main/how-to-disappear-on-ethereum.pdf).
+A short, free book on privacy on Ethereum: what each kind of privacy protects, and what it does not. First printed for Devcon 8.
 
-The book will keep evolving. To suggest a change or add content, please open an issue or pull request.
+**[Read the PDF](https://github.com/hisoka-io/how-to-disappear-on-ethereum/blob/main/how-to-disappear-on-ethereum.pdf)**
+
+## Help write the next edition
+
+The book keeps evolving. Spotted a mistake, a missing story or a better explanation? Open an issue or a pull request;
+accepted changes go into the next edition.
 
 ## Build the PDF
 
@@ -21,3 +26,5 @@ For the print-ready PDF, install Ghostscript, qpdf, and `pdfinfo`, then run:
 ```sh
 ./build.sh print
 ```
+
+Part of [Hisoka](https://github.com/hisoka-io): privacy infrastructure for Ethereum.
